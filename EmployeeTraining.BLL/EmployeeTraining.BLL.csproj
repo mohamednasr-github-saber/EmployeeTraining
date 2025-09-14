@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- BLL ممكن يحتاج Relational عشان يشتغل مع DbContext -->
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Abstractions" Version="8.0.17" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.17" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- يربط مع DAL و Models -->
+		<ProjectReference Include="..\EmployeeTraining.DAL\EmployeeTraining.DAL.csproj" />
+		<ProjectReference Include="..\EmployeeTraining.Models\EmployeeTraining.Models.csproj" />
+	</ItemGroup>
+
+</Project>
